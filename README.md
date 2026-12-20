@@ -94,6 +94,7 @@ Additional writing work includes conceptual science articles on:
 * English (Professional)
 * Sanskrit (Elementary)
 * Japanese (Elementary)
+* French (Elementary)
 
 ---
 
